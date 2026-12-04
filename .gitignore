@@ -1,0 +1,32 @@
+# Vivado output (rebuild any time with scripts/create_project.tcl)
+vivado/
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.str
+webtalk*
+usage_statistics_webtalk.*
+
+# Bitstreams go in GitHub Releases, not in git history
+*.bit
+
+# Simulation output
+build/
+*.vcd
+*.fst
+*.vvp
+
+# Python (accelerator golden model)
+__pycache__/
+.venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
